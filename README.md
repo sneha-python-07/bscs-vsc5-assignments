@@ -35,3 +35,5 @@ To learn ver ## Learning Progress
 
 Learning Git branching and merging.sion control, repository management, branching, merging, and collaboration.
 
+This is the main branch version.
+
